@@ -1,0 +1,12 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Original placeholder mark: geometric fox face. Replace with the final licensed MIMO artwork. -->
+    <path android:fillColor="#F59A5B" android:pathData="M27,42 L34,16 L52,32 Z" />
+    <path android:fillColor="#F59A5B" android:pathData="M81,42 L74,16 L56,32 Z" />
+    <path android:fillColor="#FB8B4C" android:pathData="M54,20 C72,20 84,34 84,52 C84,72 71,90 54,90 C37,90 24,72 24,52 C24,34 36,20 54,20 Z" />
+    <path android:fillColor="#FFF3E4" android:pathData="M54,62 C66,62 76,68 76,74 C76,84 66,90 54,90 C42,90 32,84 32,74 C32,68 42,62 54,62 Z" />
+    <path android:fillColor="#25242B" android:pathData="M44,50 m-4,0 a4,5 0 1,0 8,0 a4,5 0 1,0 -8,0" />
+    <path android:fillColor="#25242B" android:pathData="M64,50 m-4,0 a4,5 0 1,0 8,0 a4,5 0 1,0 -8,0" />
+    <path android:fillColor="#25242B" android:pathData="M49,68 L59,68 L54,74 Z" />
+</vector>

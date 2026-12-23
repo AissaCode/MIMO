@@ -13,6 +13,19 @@ numbers, and no guilt-tripping.
 
 ![Android](https://img.shields.io/badge/Android-26%2B-brightgreen) ![Kotlin](https://img.shields.io/badge/Kotlin-2.0.20-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
+## ⬇️ Download for Android — direct APK
+
+[![Download MIMO APK](https://img.shields.io/badge/Download_MIMO_APK-v0.2.0-brightgreen)](https://github.com/AissaCode/MIMO/releases/download/v0.2.0/MIMO-v0.2.0-mvp-debug.apk)
+
+**[Download MIMO-v0.2.0-mvp-debug.apk](https://github.com/AissaCode/MIMO/releases/download/v0.2.0/MIMO-v0.2.0-mvp-debug.apk)** — tap the link and the APK downloads directly to your Android phone. Then confirm the install when Android asks, and grant **Usage access** from inside the app (the in-app card walks you through Android Settings) to see your real screen time for today.
+
+- Size: 10,637,277 bytes · SHA-256: `c52fc7b27460d986b39baad6225aaf95f0aa18b8d7231621b3bf9dd5d2dd4702`
+- This is a **debug APK** for on-device testing — not a signed release and not on Google Play. It has not yet been verified on a physical device.
+- Release page: [MIMO v0.2.0](https://github.com/AissaCode/MIMO/releases/tag/v0.2.0)
+
+> **عربي:** اضغط رابط التحميل أعلاه لينزل الـAPK مباشرة على هاتفك، ثم أكّد التثبيت
+
+
 ## What MIMO does today (implemented in this MVP)
 
 - **Real screen time, not estimates from the app:** reads today's foreground
